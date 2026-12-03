@@ -17,7 +17,7 @@ Uma aplicacao web de lista de tarefas (To Do) desenvolvida em React com Vite e i
    VITE_APP_ID=sua_application_id
    VITE_REST_KEY=sua_rest_api_key
    ```
-   4. Rode o projeto:
+4. Rode o projeto:
    ```
    npm run dev
    ```
